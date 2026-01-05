@@ -1,0 +1,33 @@
+1.third component of langchain
+2.it lets you connect multiple tasks together by chaining it together and it helps you create an sort of like an unified workflow
+
+
+3.
+task1:
+created a prompt template-->placeholder addition with invoke()
+task2:
+passing the final prompt to llm model and calling the invoke method on it again
+->we can chain the first task and the second task, so that once the first task is done the result of that is passed to the second task and then so on and so forth.
+
+
+
+4.types of chaining
+    |_>1.extended or sequential chaining
+        chaining task one by one is a straight/sequential line
+    |_>2.parallel chaining
+        eg:
+        let you run tasks parallely or simultaneously without being dependent on each other
+                       _____>task1(brewing coffee)______
+                      /                                 \
+        chain kickoff/______>task2(bread toast)__________\serve breakfast with coffee, 
+                     \                                   /toast and fried egg
+                      \______>task3(fry an egg )________/
+    |_>3.conditional chaining
+        let you run a particular branch based on a condition
+
+                   ______chain1(OR)_____ Result
+                  /  
+        condition/_______chain2(OR)_____
+                 \
+                  \_______chain3(OR)_____
+        based on a condition it will only go towards one chain
