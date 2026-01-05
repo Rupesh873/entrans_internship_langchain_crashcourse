@@ -1,0 +1,21 @@
+Databases
+├─ Relational (SQL)
+│   ├─ MySQL
+│   └─ PostgreSQL
+├─ Non-Relational (NoSQL)
+│   ├─ Document → Firestore, MongoDB
+│   ├─ Key-Value → Redis, DynamoDB
+│   ├─ Column-Family → Cassandra, HBase
+│   └─ Graph → Neo4j, ArangoDB
+├─ NewSQL
+│   ├─ CockroachDB
+│   └─ Google Spanner
+├─ In-Memory
+│   ├─ Redis
+│   └─ Memcached
+├─ Time-Series
+│   ├─ InfluxDB
+│   └─ TimescaleDB
+└─ Object-Oriented
+    ├─ db4o
+    └─ ObjectDB
