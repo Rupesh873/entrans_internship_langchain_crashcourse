@@ -1,0 +1,8 @@
+1.what is langchain? why it is used?
+2.python development setup
+3.langchain core components
+    1.chat models
+    2.prompt templates
+    3.chains
+    4.rag
+    5.agents and tools

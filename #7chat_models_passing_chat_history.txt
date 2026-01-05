@@ -1,0 +1,10 @@
+types of messages in langchain
+
+1.system message: defines the ais role and sets the context for the conversation.
+example: "you are a marketing expert"
+
+2.human message: represents the user input or questions directed to ai
+example: "what is a good marketing stratergy?"
+
+3.aimessage: contains ais response based on previous message
+example: "focus on social media engagement"

@@ -1,0 +1,3 @@
+1.python 3.8 and above
+2.code editor(pycharm, vscode, sublime)
+3.open api account(to get the api key)
