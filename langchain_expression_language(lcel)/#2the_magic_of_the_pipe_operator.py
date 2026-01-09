@@ -11,11 +11,10 @@ class CRunnable(ABC):
         """
         pass
     def invoke(self,data):
-        processed_data=self.process(data)
-        if self.next is not None:
-            return self.next.invoke(processed_data)
-        return processed_data
+        # Default execution: just run this runnable
+        return self.process(data)
     def __or__(self,other):
+        # Operator overloading for pipeline creation
         return CRunnableSequence(self,other)
 
 
