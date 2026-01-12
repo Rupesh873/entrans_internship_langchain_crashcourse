@@ -32,3 +32,11 @@ parse_output=RunnableLambda(lambda x: x.content)
 
 #create a runnable sequence (equivalent to the lcel chain)
 chain= RunnableSequence(first=format_prompt,middle=[invoke_model],last=parse_output)
+
+
+#run the chain
+response=chain.invoke({"animals":"cat","count":2})
+
+
+#output
+print(response)
