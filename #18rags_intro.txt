@@ -1,0 +1,26 @@
+Retrieval augmented generation(rags)
+1.Retrieval-Augmented means:
+    The model first retrieves relevant external information, then uses that information to generate the answer.
+
+2.RAG is a technique where an LLM first retrieves relevant information from external data sources and then uses that information to generate a response.
+
+3.the fourth component of langchain
+
+4.the problem rags solve:
+    ->rags give llms additional knowledge
+    ->in other words, we use rags to provide llms an external source of information to give better answers to our prompts
+
+5.real world example:
+    ->lets say you are working at a company  with 100s of internal documents(like policy guidelines,technical specs). these are the private documents that llm doesnot know. 
+    ->now, if you have a question that could be answered by one of these documents, you would normally need to search through each file manually.
+    ->but with rags, this process can be streamlined.
+    ->what you are going to do is instead of going through all the files manually by yourself, which is like the most least efficient way of doing things. what we do is we make all of these private data available to the llm, basically we give this external source of information to the llm.
+    ->so next time you have a question, you can just ask it in simple english and the llm retrieves the most relevant info from those documents and uses it to give you an accurate answer- all in one go.
+
+6.next challenge: context window limitation
+    ->it solves this problem by only pulling/retrieving the relevant sections of the documents based on the user prompt
+
+7.definition: 
+    ->rag is a method where we combine llms with a retrieval system
+    ->this retrieval system can search through vast sources of external information- like documents, databases, or knowledge bases- whenever the llm needs additional knowledge to give you a better answers
+    ->all the while making sure llms are not overwhelmed with bigger prompts.
