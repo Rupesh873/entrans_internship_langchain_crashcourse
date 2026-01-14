@@ -1,0 +1,31 @@
+1.what are embeddings?
+    ->vector embedding is a mathematical representation of words, sentences or even images.
+    ->for example, the word "cat" can have a vector embedding that can look something like this: [34,21,7.5,-12,0.2,18,-3]
+    ->this is how chatgpt works under the hood.    
+    ->so this is a computers way of making sense of the word "cat".
+    ->basically each of these numbers can represent a certain aspect of the word "cat".
+    ->examples: 
+        cat-[34,21,7.5,-12,0.2,18,-3]
+            ->first number in the array, 34 could represent the size of the cat.
+        kitten-[33,8,7.5,-12,0.2,18,-3]
+            ->so if there was a similar representation of the word lets say kitten, then the first value of the kitten vector embedding would be close to 34, because with regards to size they are much similar.
+        elephant-[2,62,2,34,46,24]
+            ->compare to kitten and cat, the first number can be farther away from 34 because the sizes are very different.
+
+        ->we can think of the same thing for the second number as well. so lets say the second number might represent wether its pet or not.
+        dog-[22,8,2,34,46,24]
+            ->so if we vectorize the word dog then the second value in the vector would be closer to the second value of the cat, because both cats and dogs are pets, so its going to be closer.
+
+2. see #20rags_embeddings_and_vectordbs.png
+->each of the values are actual coordinates in a multi-dimensional space.
+->we are taking a simple example in the form of 2d graphs.
+->cat and kitten are very similar in the meaning and their vector coordinates are very similar. this is why we see cats and kitten closer together in the map and are farther away from the rest. 
+->in reality though a vector has hundreds of dimensions that has some information about the relationship between the words and sentences and etc etc. 
+->so basically words and sentences with similar meaning hang out together and then something unrelated will be farther away from it.
+->so once we create a vector embedding we can then store it in a database.
+
+
+3.vector db definition:
+->a database built to store all the vector embeddings is considered a vector database.
+->database basically lets us retrieve information or update information or do something like that.
+->this vector database as well it enables us to retrieve information based on meaning rather than exact word matches.
