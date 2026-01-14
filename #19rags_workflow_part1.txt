@@ -1,0 +1,39 @@
+see #19rags_workflow_part1.png image
+
+1.introduction:
+    ->breaking down entire retrieval augmented system and looking at each of the components so that we can see what exactly is going on
+    ->first part- taking huge documents, processing it and storing it in a special database called vector database
+    ->second part- user asking questions, the retriever taking the relevant information from the vector db and then feeding the llm with user prompt and relevant information taken from the vector db
+
+
+    ->pdf is insanely big and is 10 million tokens long
+
+2.what are tokens?
+    ->in the context of language models, a token is a unit of text that the model processes.
+    ->tokens can be as short as one character or as long as one word, depending on the language and structure of the text.
+    ->for example, the word "hello" is one token, while the phrase "I'm" is typically broken down into two tokens: "I" and "m".
+    ->tokens are crucial because llms have a limit on how many tokens they can handle at once, often referred to as the "context window".
+    ->this means that if we have a pdf thats 10 million tokens long, we cant feed it to the model in one go.
+
+    ->context windows of different popular models out there:
+        gpt3.5- 16000tokens
+        gpt4- 130,000tokens
+        gemini- 1,000,000tokens
+        example pdf-10,000,000tokens(our example)
+
+    ->in the rags system we are going to be putting all that text documents through a process called chunking which is going to be our step2.
+    ->chunking is a process where we can split big documents into several smaller chunks and you can see here that each chunk is worth thousand tokens. 
+    ->here: 1chunk=1000tokens, 10000chunks=1million tokens
+    ->we are chunking it because we cannot dump all these large files into chatgpt. but if we make smaller chunks and based on the user prompt this component retriever, what will do is, it will go query only those relevant chunks based on users prompt and pass it to the model along with the user prompt.
+    ->we are doing this, we can pass in not just one or two chunks but actually a lot of chunks right, if each of the chunk is like 1000 tokens and the free version of chatgpt even accepts like 16000 chunks. so we can pass in like 12 13 14 chunks and in addition to the users prompt which could be one thousand or two thousand tokens right. yeah we also have a lot of room for the users question as well about those chunks. 
+
+
+3.what exactly is a chunk and what does it have?
+    ->basically they are just plain text
+
+->so far we have a huge text and split it into chunks and now our next goal is to extract only the chunks that are relevant to the user prompt.
+->collect only those particular chunks and send it to the model along with the prompt.
+
+how can we actually query only the chunks that are relevant?
+    ->we need to be collecting the chunks based on meaning and not the exact word itself and this is where the concept of embedding and vector databases come into play.
+    ->it let us search for chunks semantically or in other words based on meaning and not look for exact words or letters.
