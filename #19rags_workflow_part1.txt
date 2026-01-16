@@ -1,5 +1,6 @@
 see #19rags_workflow_part1.png image
 
+
 1.introduction:
     ->breaking down entire retrieval augmented system and looking at each of the components so that we can see what exactly is going on
     ->first part- taking huge documents, processing it and storing it in a special database called vector database
@@ -7,6 +8,7 @@ see #19rags_workflow_part1.png image
 
 
     ->pdf is insanely big and is 10 million tokens long
+
 
 2.what are tokens?
     ->in the context of language models, a token is a unit of text that the model processes.
