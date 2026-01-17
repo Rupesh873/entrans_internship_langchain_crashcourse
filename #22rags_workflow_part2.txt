@@ -1,1 +1,9 @@
 see #19rags_workflow_part1.png image
+
+->second part of the workflow. it starts with user asking questions/prompt about the book.
+->what we do is we also convert this question or prompt into an embedding as well.
+->next thing is we have a retriever component that takes this embedding which we know is the mathematical representation of the prompt and then asks the vector store, hey give me the top five relevant chunks for this particular question. 
+->vector store basically have very low latency meaning they are very fast because they are working with numbers. 
+->so this vector store with this extremely low latency and high speed gives back top five chunks with the highest relevant scores.
+->we are going to send both the question in plain text as well as chunk in the plain text to the llm.
+->so now the llm has all the relevant passages and users question. the llm is now able to sort the reason and give a very informed and finally llm is going to respond back to the user 
