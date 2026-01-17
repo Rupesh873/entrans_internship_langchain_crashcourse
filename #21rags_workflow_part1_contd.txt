@@ -4,4 +4,11 @@ see #19rags_workflow_part1.png image
 ->we have split the huge document into several chunks which is going to be the first step.
 ->second step- we are converting each of those chunks into vector embeddings. vector embeddings are mathematical representations of texts in the chunks.
 ->we can use llm embedders to convert text to vector embeddings(costs money). open ai provides us with embedder api that lets you convert simple text into embeddings.
-->so once we have converted it we are then going to have all the embeddings for each of the chunks and finally we are going to store all of that in the vector store. 
+->so once we have converted it we are then going to have all the embeddings for each of the chunks and finally we are going to store all of that in the vector store.
+->we store the actual plain text plus the embedded version of each of the chunk. Each of the chunk in the vector store is going to have the embedded version as well as the plain text version as well.
+->so now our entire book or pdf or just pretty much any private data is completely present in our vector store.
+
+
+
+
+The user prompt is converted into a query embedding by the retriever, which is compared with chunk embeddings in the vector database. The retriever returns relevant chunks as text, and then the LLM internally converts that text into token embeddings to generate the answer.
