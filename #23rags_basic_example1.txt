@@ -1,0 +1,10 @@
+chunk overlap?
+
+reason#1
+->chunk overlap defines how many characters(or tokens, depending on the splitter) should be included in both the end of one chain and the beginning of the next.
+->by setting the chunk overlap=0, you are telling the splitter to ensure that theres no overlap between chunks.
+->if you set the chunk_overlap=100, for example, the last 100 characters of one chunk will appear at the beginning of the next chunk. this helps preserve context across chunks.
+
+
+reason#2:semantic understanding
+->especially when working with large texts(like books), chunking with overlap can help with better understanding across the chunks when quering or processing.
