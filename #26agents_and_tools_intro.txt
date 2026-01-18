@@ -1,0 +1,42 @@
+->think of agents as the "problem-solvers" of the ai world. agents are capable of thinking on their own.
+->in other words, its ai that can make autonomous decisions.
+->in the case of chains and rags, they follow our specific instruction.
+->but agents, they actually take it a step further. they can decide for themselves what steps to take on their own.
+
+
+what exactly are agents?
+->think of agents as ai decision makers that can pick the right tool for the job without being told what to use.
+->just like a chef who knows when to use a knife, whisk, or oven to create a perfect dish, an ai agent can decide when it should browse the internet, or when to use a calculator or when to make an api call to your database.
+
+
+what are tools then?
+->tools are specific functions that agents can use to complete tasks.
+->just like a chef's kitchen tools (knife for cutting, oven for baking, blender for mixing),tools are the specified abilities we give to ai- like giving it a calculator, tool or a search engine tool, or a calendar tool.
+
+
+->agents help language models decide what actions to take when solving a problem.
+->they choose the right tool at the right time without us telling them which tool to use.
+
+example: 
+->if i ask an ai agent "what is the weather at paris +5", it gets really interesting.
+->the ai agent isnt just randomly picking tools- its actually thinking through the process, kind of like a detective solving a case.
+->firstly, the agent saw two parts to the problem: finding weather and doing math.
+->it knows to get the weather first(because you cant add 5 to something you dont know yet)
+->then it uses the calculator tool to add 5.
+
+->but you might ask, how does the agent know what to do first and what to do second?
+->this is where the concept of reACT comes in.
+->this is one of the best known patterns in ai today to build agents. and by reACT i dont mean the frontend framework. we are talking in terms of ai terms. it stands for reasoning + acting.
+->this is basically a concept that mimics how human beings think.
+
+
+reACT patterns
+->think- it first thinks
+->act- the agent can act or perform the task using various tools available
+->observe: observe what happened 
+-> and lastly repeat the entire process if needed.
+
+
+example of complicated prompt:
+->"should i pack an umbrella for my trip to london next week, and what restraunts should i book?"
+->now this is a multistep problem and our ai-agent might loop through thought-action-observation-repeat-thought-action-observation multiple times to solve the problem.
