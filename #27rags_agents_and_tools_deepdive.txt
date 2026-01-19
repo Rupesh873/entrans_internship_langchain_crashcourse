@@ -1,0 +1,26 @@
+agent control flow
+
+step1: prompt initialization
+->you provide a prompt to the agent, such as react prompt.
+->the prompt includes:
+    -an instruction to the llm about its task(eg., reasoning step-by-step and deciding when to use tools.)
+    -a description of available tools, including their names and usage details
+
+
+step2: agent execution
+->when the user provides a query to the agent, the llm interprets the query and generates a response.
+->the llm doesnot directly execute the tools; instead, it suggests what tool to call and optionally provides arguments based on its reasoning.
+
+
+step3: tool invocation
+->the agents framework(langchain) intercepts the llms output to check if it suggests a tool invocation.
+->if a tool is suggested, langchain calls the tools in your python code, passing in any arguments the llm has proposed.
+
+
+step4: tool execution
+->the tool runs in your python environment, with access to your systems resources(like the current time, file system, apis, etc.)
+->the tool returns its result to the langchain.
+
+
+step5: llm response
+->langchain sends the tools output back to the llm for further reasoning or generating a final response for the user. 
